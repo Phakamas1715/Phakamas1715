@@ -30,7 +30,8 @@ DormFlow Thai: Student housing management - https://dormflowthai.lovable.app/
 
 NoomNuGaom Playbook: Digital strategy playbook - [((https://noomnugaom.pages.dev/))
 
-Kap Car Trilingual Journeys: Trilingual travel platform - [https://kap-car-trilingual-journeys.lovable.app](https://kap-car-trilingual-journeys.lovable.app)
+Kap Car Trilingual Journeys: Trilingual travel platform - [https://kap-car-trilingual-journeys.lovable.app](https://kap-car-trilingual-journeys.lovable.app) 
+Gilded Wreath Boutique: Online boutique storefront -[( https://gilded-wreath-boutique.lovable.app))
 📬 Let's Connect
 
 Email: phakamas.nph@gmail.com
