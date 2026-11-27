@@ -32,6 +32,10 @@ NoomNuGaom Playbook: Digital strategy playbook - [((https://noomnugaom.pages.dev
 
 Kap Car Trilingual Journeys: Trilingual travel platform - [https://kap-car-trilingual-journeys.lovable.app](https://kap-car-trilingual-journeys.lovable.app) 
 Gilded Wreath Boutique: Online boutique storefront -[( https://gilded-wreath-boutique.lovable.app))
+
+Cleanser Mild by Pipo: Skincare product web application - https://cleansermild-bypipo.lovable.app
+
+
 📬 Let's Connect
 
 Email: phakamas.nph@gmail.com
